@@ -224,7 +224,7 @@ The WebGuard backend is deployed using Vercel.
 
 **Backend Deployment URL:**
 
-https://web-guard-qtkt-psi.vercel.app/
+https://webguard-frontend-lyart.vercel.app/
 
 The backend provides the URL scanning API and processes requests from the web interface and browser extension.
 
